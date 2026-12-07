@@ -1,4 +1,3 @@
-# Program to illustrate different data types
 
 a = 10
 b = 'A'
